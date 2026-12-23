@@ -1,0 +1,232 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,url}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{proposition}[theorem]{Proposition}\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}\newtheorem*{remark}{Remark}
+\newcommand{\eps}{\varepsilon}\newcommand{\pt}{\partial_t}\newcommand{\pp}{\partial_\varphi}\newcommand{\R}{\mathbb R}
+\newcommand{\vv}{v\otimes v}\newcommand{\tr}{\operatorname{tr}}\newcommand{\adj}{\operatorname{adj}}\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\<}{\langle}\renewcommand{\>}{\rangle}\newcommand{\D}{\Delta}\newcommand{\Rr}{\mathcal R}\newcommand{\qh}{\hat q}
+\emergencystretch=1.5em
+\title{Obstructions to a Gordon form of the Kerr metric}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{Preprint, version 1.0, 23 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A metric is in Gordon form if it is $f+v\otimes v$ with $f$ flat and $v$ a timelike one-form. Liberati, Tricella and Visser found approximate Gordon forms of the Kerr metric and asked for an exact one. We prove that on no open set of the Kerr spacetime ($M$, $a$ nonzero) the metric is $f\pm v\otimes v$ with $v$ free of vorticity; no symmetry and no causal type of $v$ is assumed. If $v$, possibly with vorticity, is invariant under the two Killing fields, the axial one acting on $f$ as a rotation and the stationary one as a translation plus a uniform rotation, then the Kerr--Schild form, with $v$ null, is the only one. This excludes an exact form within the ansatz of these authors, and we show that their approximate form for slow rotation does not extend to second order in $a$. If $v$ and the conformal factor are invariant and the axial field acts on $f$ as a rotation, then Kerr is not conformal to $f\pm v\otimes v$ with $v$ free of vorticity either. So it is not the acoustic metric of a steady, axisymmetric, irrotational flow of a relativistic fluid on flat spacetime. For Schwarzschild we list all forms with $v$ timelike and free of vorticity. A Gordon form of Kerr with vorticity that does not share the symmetry, or on which the stationary field acts as a boost, is not excluded. The paper has not been peer reviewed.
+\end{abstract}
+
+\section{The question and the results}
+\subsection{The question}
+In 1923 Gordon \cite{Go} described light in a moving medium with refractive index $n$ by the metric $\eta+(1-n^{-2})\,V\otimes V$, where $\eta$ is the Minkowski metric and $V$ the four-velocity of the medium. Sound in a relativistic fluid is described by a metric conformal to one of this kind \cite{VM}. Such metrics are a basis of analogue models of gravity \cite{BLV}. The Schwarzschild metric has a Gordon form \cite{Ro}. For the Kerr metric \cite{Ke} the Kerr--Schild form \cite{KS} is known, where the one-form is null. Liberati, Tricella and Visser \cite{LTV} asked for a Gordon form of the Kerr metric. They found two approximate ones, for slow rotation and near the null case, and wrote that these results ``plausibly suggest the existence of an (as yet unknown) full analytical expression''.
+
+We write the forms in question as
+\begin{equation}\label{strict} g=f+\eps\,\vv,\qquad f\ \text{flat, of Lorentzian signature},\quad \eps=\pm1,\end{equation}
+\begin{equation}\label{conf} g=\Omega^2\,(f+\eps\,\vv),\qquad \Omega>0 .\end{equation}
+The one-form $v$ is not normalized. If $v$ is timelike, $\eps=1$ is the case $n>1$ and $\eps=-1$ the case $n<1$; $n$ may depend on the point. We call \eqref{strict} the strict and \eqref{conf} the conformal form. All one-forms are of class $C^2$. We say that $v$ is \emph{free of vorticity} if $v\wedge dv=0$, that is, if $v$ is locally a function times a gradient. A form is a statement about an open set $U$ of spacetime, which can be small.
+
+Kerr means the Kerr metric with real parameters $M\ne0$, $a\ne0$; $a>M$ is allowed. In Boyer--Lindquist coordinates $(t,\varphi,r,\theta)$ let
+\[x=\cos\theta,\ \ y=\sin^2\theta,\ \ \Rr=r^2+a^2,\ \ S=r^2+a^2x^2=\Rr-a^2y,\ \ G=2Mr/S,\ \ \D=r^2-2Mr+a^2 .\]
+Then $g_{tt}=-1+G$, $g_{t\varphi}=-ayG$, $g_{\varphi\varphi}=y(\Rr+a^2yG)$, $g^{rr}=\D/S$, $g^{yy}=4y(1-y)/S$ and $g_{tt}g_{\varphi\varphi}-g_{t\varphi}^2=-\D y$. All these are rational functions of $r$ and $y$. This is used often: an identity between rational functions that holds on an open set holds everywhere.
+
+\subsection{Results}
+\begin{theorem}[no vorticity]\label{A} On no nonempty open set of Kerr is $g=f+\eps\,\vv$ with $f$ flat and $v$ free of vorticity.
+\end{theorem}
+No symmetry of $f$ or $v$ is assumed, and $v$ may be timelike, spacelike or null. The idea: rescaling the unit normal of a family of hypersurfaces changes the curvature in such a way that the Pontryagin density of an Einstein metric of this form is zero. For Kerr it is not zero.
+
+If $v$ is invariant under $\pt$ and $\pp$, then so is $f$, and $\pt$, $\pp$ are Killing fields of the flat metric $f$, that is, elements of its Poincar\'e algebra.
+
+\begin{theorem}[steady, axisymmetric, with or without vorticity]\label{B} Let $g=f+\eps\,\vv$ on an open set of Kerr, $f$ flat, and let $v$ be invariant under $\pt$ and $\pp$. Suppose that $\pp$ acts on $f$ as a constant $k\ne0$ times a rotation about an axis, and $\pt$ as $W\pp$ plus a translation, $W$ constant. Then $v$ is null, $W=0$, $k^2=1$, and $v=\pm|G|^{1/2}\bigl(dt-ay\,d\varphi\pm'\frac S\D\,dr\bigr)$. This is the ingoing or the outgoing Kerr--Schild form.
+\end{theorem}
+The translation can be timelike, spacelike or lightlike. In particular there is no such form with $v$ timelike for any $a\ne0$. No expansion in $a$ is used. The ansatz of \cite[eqs.~(38)--(41) and (57)--(60)]{LTV} is the case $W=0$, $k=1$: there $t$ is rescaled by a constant and shifted by a function of $(r,\theta)$, and the other coordinates are shifted by functions of $(r,\theta)$. So Theorem~\ref{B} excludes an exact form inside this ansatz. The two approximate forms exist, and the question is how far they go. For slow rotation the answer is: not to the next order (Proposition~\ref{slow}).
+
+\begin{theorem}[conformal form]\label{C} On no nonempty open set of Kerr is $g=\Omega^2(f+\eps\,\vv)$ with $f$ flat, $v$ free of vorticity, $\Omega$ and $v$ invariant under $\pt$ and $\pp$, and $\pp$ acting on $f$ as a constant times a rotation about an axis.
+\end{theorem}
+Nothing is assumed about the action of $\pt$ on $f$, and nothing about the causal type of $v$. If the open set contains points of the axis, the assumption on $\pp$ is satisfied automatically (Lemma~\ref{axis}).
+
+\begin{theorem}[Schwarzschild]\label{D} Let $g$ be the Schwarzschild metric, $M>0$, on a connected open set of the region $r>0$, $r\ne2M$, and $F=1-2M/r$. If $g=f+\eps\,\vv$ with $f$ flat and $v$ timelike and free of vorticity, then $\eps=1$ and
+\begin{equation}\label{schw} f=-dT^2+dr^2+r^2(d\theta^2+\sin^2\theta\,d\varphi^2),\qquad dT=\lambda\,dt+C\,dr,\qquad C=\pm\frac1F\sqrt{\frac{2M}r\Bigl(\lambda^2-1+\frac{2M}r\Bigr)},\end{equation}
+where $\lambda=\lambda(t,r)>1$ (after a change of the sign of $T$). On a dense open set, locally, either $\lambda$ is constant, or $d\lambda\ne0$ and
+\begin{equation}\label{env} t+\partial_\lambda Q(r,\lambda)=\Phi'(\lambda),\qquad \partial_rQ=C(r,\lambda),\qquad T=\lambda t+Q-\Phi(\lambda),\end{equation}
+with a function $\Phi$ of one variable. Conversely, all these are Gordon forms with $v$ free of vorticity.
+\end{theorem}
+The forms with constant $\lambda$ are known \cite{Ro}, \cite[Section~3.4]{LTV}; $1/\lambda$ is the speed of light in the medium. The forms \eqref{env} with $d\lambda\ne0$ are spherically symmetric but not steady. So already for $a=0$ a Gordon form does not have to share the symmetry of $g$.
+
+\subsection{What was known}
+\emph{Vorticity.} Liberati, Tricella and Visser computed the vorticity of their approximate form to first order in $a$, found that it is not zero, and concluded that ``any analogue model of the Kerr geometry will have to necessarily include vorticity in the background flow'' \cite[Section~5]{LTV}; see also \cite{LSTV}. Theorem~\ref{A} proves this for the strict form without approximation, and Theorem~\ref{C} for the conformal form with the symmetry stated there. In \cite[Section~4]{VL} it is said that the Kerr geometry ``has also proven impossible to accommodate'' in the Gordon form except in limits. We found no proof there or in the papers cited there.
+
+\emph{Conformally flat slices.} The usual laboratory analogue is the metric of sound in a Newtonian fluid with velocity $u$ and speed of sound $c$, which is conformal to $-c^2dT^2+(dx-u\,dT)^2$ \cite{Un}. Its slices $T=$ const are conformally flat. Garat and Price \cite{GP} proved that Kerr has no conformally flat slices that are axisymmetric and go smoothly to the slices of constant Schwarzschild time for $a\to0$. Valiente Kroon \cite{K1,K2} obtained from expansions near infinity that Kerr admits no conformally flat slices. De~Felice et al.\ \cite{DF} treat slices $t=F(r,\theta,a)$ order by order in $a$ and find an obstruction at the fifth order. So Kerr is not a Newtonian acoustic metric, with or without vorticity, at least if the slices reach infinity. This was noted in \cite{VW}, where it is also shown that the \emph{equatorial slice} of Kerr is one. These results do not contain Theorems~\ref{A}--\ref{C}: the hypersurfaces orthogonal to $v$ in \eqref{conf} carry $\Omega^2$ times the metric of a hypersurface of Minkowski space, which need not be conformally flat. The two kinds of acoustic metric are compared in \cite{GL}.
+
+\emph{Other deformations of flat metrics.} \'Alvarez and Anero \cite{AA} study $\bar g+\vv$ for $v$ of constant norm and Ricci flat $\bar g$. Under the assumption that $\vv$ satisfies the Fierz--Pauli equation they obtain that $v$ must be closed for the new metric to be Ricci flat. By Theorem~\ref{A} such deformations of a flat metric never give Kerr. Llosa and Carot \cite{LC1,LC2} prove that every analytic Lorentzian metric is $\alpha f+\beta H$ locally, with $f$ flat and $H$ a projector of rank two, and that symmetries can be kept. Here the rank is one.
+
+We found no earlier proof of Theorems~\ref{A}, \ref{B} and \ref{C} and no earlier list as in Theorem~\ref{D}. Our search covered the papers that cite \cite{LTV} (14 in the INSPIRE database on 23 December 2026, most of them by title only) and the papers quoted here.
+
+\subsection{What stays open}\label{open}
+The theorems do not say that Kerr has no Gordon form. The following cases are open, as far as we know.
+\begin{enumerate}\setlength{\itemsep}{1pt}
+\item The strict form with vorticity, if $v$ is not invariant under both Killing fields. Theorem~\ref{D} shows that lack of symmetry cannot be dismissed.
+\item The strict form with vorticity and with invariant $v$, if $\pt$ acts on $f$ as a boost, or as a boost plus a rotation. On open sets that meet the axis this is the only invariant case left (Corollary~\ref{axiscor}).
+\item Invariant forms on open sets away from the axis on which $\pp$ acts on $f$ as something else than a rotation, for example as a boost, a null rotation, a screw motion or a translation. On a small open set nothing forces the orbits to be closed. (Both fields cannot be translations, see the end of Section~\ref{secB}.)
+\item The conformal form with vorticity, even if it is steady and axisymmetric.
+\item The conformal form without vorticity, if $\Omega$ or $v$ is not invariant, or if $\pp$ does not act as a rotation.
+\end{enumerate}
+
+\subsection{What this means for fluid analogues}
+Take a relativistic perfect fluid with a barotropic equation of state in flat spacetime, in irrotational motion, with any density and any position-dependent speed of sound. The metric seen by sound has the form \eqref{conf}, with $v$ free of vorticity \cite{VM}. Theorem~\ref{C} says: if the flow is steady and axisymmetric, then its sound cones are not the light cones of any open piece of Kerr. Here steady means that the flow does not change in time in an inertial frame, a uniformly rotating frame or a uniformly accelerated frame. The conformal factor is free, so this is a statement about cones, not only about the metric. The same holds for light in an isotropic medium that moves without vorticity.
+
+It does not say that analogue black holes with rotation are impossible. Flows with a horizon, an ergoregion and superradiance exist; they are not Kerr. It does not say anything about flows with vorticity, unsteady flows, anisotropic media or fluids in a curved background, and it does not exclude approximate models: for small $a$ there is a Gordon form to first order. The equatorial plane alone can be modelled \cite{VW}. In Theorems~\ref{A} and \ref{B} the conformal factor is fixed to one. For sound and light cones this is a restriction, so these two theorems have no direct meaning for a laboratory. They answer the geometric question of \cite{LTV}.
+
+\section{Forms without vorticity}\label{secA}
+\begin{lemma}\label{pont} Let $f$ be a metric of constant curvature $\kappa$ and $g=f+\eps\,\vv$ an Einstein metric, with $v\wedge dv=0$ and $v$ nowhere null for $g$. Then the Pontryagin density ${}^*\!RR=\frac12\epsilon^{abcd}R_{abef}R_{cd}{}^{ef}$ of $g$ is zero.
+\end{lemma}
+\begin{proof} Locally $v=N\,d\phi$. Let $\Sigma$ be the hypersurfaces $\phi=$ const. The metrics $f$ and $g$ induce the same metric $h$ on $\Sigma$. Let $u$ be the unit normal for $g$, $g(u,u)=\sigma=\pm1$. For $X$ tangent to $\Sigma$ we have $v(X)=0$, so $f(u,X)=0$. Hence $u$ is normal to $\Sigma$ for $f$ as well, and $f(u,u)=\sigma\mu$ with $\mu=1-\sigma\eps\,v(u)^2\ne0$. The $f$-unit normal is $u/\lambda$, $\lambda=|\mu|^{1/2}$. Let $K=\frac12\mathcal L_ug$ on $\Sigma$ be the second fundamental form for $g$. Since $\mathcal L_u(\vv)$ vanishes on tangent vectors, the second fundamental form for $f$ is $K/\lambda$. Let indices $i,j,\dots$ belong to $\Sigma$. The Gauss equations for $g$ and $f$ have the same intrinsic curvature of $h$. Subtracting them gives
+\begin{equation}\label{gauss}R_{ijkl}=\kappa\,(h_{ik}h_{jl}-h_{il}h_{jk})-\sigma\Bigl(1-\frac1\mu\Bigr)(K_{ik}K_{jl}-K_{il}K_{jk}).\end{equation}
+The Codazzi equation for $f$ says that $D_i(K_{jk}/\lambda)$ is symmetric in $i,j$. With $\ell=D\ln\lambda$ the Codazzi equation for $g$ becomes
+\begin{equation}\label{codazzi}R_{ijku}=\pm(\ell_iK_{jk}-\ell_jK_{ik}),\end{equation}
+where the sign depends only on conventions. Let $P_{ik}=h^{jl}R_{ijkl}$ and let $D_{ik}=P_{ik}-\frac12h_{ik}\tr P$ be the Einstein tensor that belongs to \eqref{gauss}. By the theorem of Cayley and Hamilton the Einstein tensor of $K_{ik}K_{jl}-K_{il}K_{jk}$ is $-\adj K$, with $K\adj K=\det K\cdot1$ for the endomorphism $K$. So
+\[D=-\kappa h+\sigma\Bigl(1-\frac1\mu\Bigr)\adj K,\qquad H_{mk}:=\tfrac12\epsilon_m{}^{ij}R_{ijku}=\pm\epsilon_m{}^{ij}\ell_iK_{jk}.\]
+The trace of $H$ is zero because $K$ is symmetric. Therefore
+\begin{equation}\label{key}D^{mk}H_{mk}=\pm\sigma\Bigl(1-\frac1\mu\Bigr)\epsilon^{mij}\ell_i\,(K\adj K)_{jm}=\pm\sigma\Bigl(1-\frac1\mu\Bigr)\det K\,\epsilon^{mij}\ell_ih_{jm}=0 .\end{equation}
+Now let $R_{ab}=\Lambda g_{ab}$ and $E_{ik}=R_{iuku}$. The tangential part of this equation is $P_{ik}+\sigma E_{ik}=\Lambda h_{ik}$. So $E$ differs from $-\sigma D$ by a multiple of $h$, and $E^{ik}H_{ik}=0$. In each term of ${}^*\!RR$ exactly one of the four indices of $\epsilon$ is $u$. Hence ${}^*\!RR$ is a combination, with universal constants, of $\epsilon^{ijk}R_{uiul}R_{jk}{}^{ul}$ and $\epsilon^{ijk}R_{uilm}R_{jk}{}^{lm}$, that is, of $E^{ik}H_{ik}$ and $D^{ik}H_{ik}$. Both are zero.
+\end{proof}
+The proof does not need that $K$ can be diagonalized, which can fail if $u$ is spacelike. The field equation is needed: \eqref{key} holds for every $g$ of this form, but $E^{ik}H_{ik}$ is not zero in general.
+
+\begin{proof}[Proof of Theorem~\ref{A}] For Kerr
+\begin{equation}\label{kerrpont}|{}^*\!RR|=\frac{96M^2\,|r\,q\,(3r^2-q^2)(r^2-3q^2)|}{(r^2+q^2)^6},\qquad q=ax\end{equation}
+(see for example \cite{AY}; it is $48\,|\mathrm{Im}\,\Psi_2^2|$ with $\Psi_2=-M/(r-iq)^3$). For $a\ne0$ this is not zero on any open set. Suppose $g=f+\eps\,\vv$ on $U$ with $v\wedge dv=0$. The set where $v$ is not null is open, and by Lemma~\ref{pont} with $\kappa=0$ it is empty. So $v$ is null on $U$. It is not zero on an open set, because $g$ is not flat. Where $v\ne0$ the form is a Kerr--Schild form of a vacuum metric. Then $v$ is tangent to a geodesic congruence, and this is a repeated principal null direction of the Weyl tensor \cite{KS}, \cite[Chapter~32]{St}. The two such congruences of Kerr have the twist $\pm\mathrm{Im}\,(r-iq)^{-1}$, which is not zero for $q\ne0$. So $v\wedge dv\ne0$, a contradiction.
+\end{proof}
+\begin{remark} The horizons, the ergoregion, the axis, $r<0$ and $a\ge M$ are included, since no coordinates are used. On the equatorial plane \eqref{kerrpont} vanishes, so nothing follows for the equatorial slice. The proof for $v$ not null works without change if $f$ has any constant curvature, and also for the Kerr--de~Sitter metrics, since $\Psi_2$ is the same function there.
+\end{remark}
+
+\section{Steady, axisymmetric strict forms}\label{secB}
+\subsection{Reduction to one condition}
+Let the assumptions of Theorem~\ref{B} hold and write $\xi=\pt-W\pp$ for the translation. Since $\pt$ and $\pp$ commute, $\xi$ lies in the plane of the axis (the flat 2-plane $\Pi$ orthogonal to the orbits of the rotation). Thus $f=f_\Pi+d\rho^2+\rho^2d\psi^2$, $\pp=k\,\partial_\psi$. Put
+\[Y=f(\pp,\pp)=k^2\rho^2,\quad f(\xi,\xi)=-c,\quad \gamma =c-1,\quad \delta=v(\xi),\quad v_\varphi=v(\pp),\quad w=v_r\,dr+v_y\,dy .\]
+First let $c\ne0$. The components of $g=f+\eps\,\vv$ along $\xi$ and $\pp$ are
+\[g_{\varphi\varphi}=Y+\eps v_\varphi^2,\qquad e:=g_{t\varphi}-Wg_{\varphi\varphi}=\eps\,\delta v_\varphi,\qquad \mathcal D:=c+g_{tt}-2Wg_{t\varphi}+W^2g_{\varphi\varphi}=\eps\,\delta^2 .\]
+So $Y=n/\mathcal D$ with $n=\mathcal D\,g_{\varphi\varphi}-e^2$. The functions $e$, $\mathcal D$, $n$ do not vanish identically (look at the lowest order in $y$). The components $g_{tj}=g_{\varphi j}=0$, $j\in\{r,y\}$, give
+\[f(\pp,\cdot)=Y(d\varphi+W\,dt)-\eps v_\varphi w=\tfrac Yk\,d\psi,\qquad f(\xi,\cdot)=-c\,dt-\eps\,\delta\,w .\]
+The first is $Y/k$ times a closed form and the second is constant. Hence $(v_\varphi/Y)\,w$ and $\delta\,w$ are closed, so
+\begin{equation}\label{q}w\wedge dq=0,\qquad q:=\frac{\eps\,\delta\,Y}{v_\varphi}=\frac ne=-\frac{(\gamma +G)\Rr+\gamma a^2yG}{aG+W(\Rr+a^2yG)} .\end{equation}
+$q$ is not constant: at $y=0$ this would give $\gamma \Rr^2+2Mr\Rr=\text{const}\cdot(2Mar+W\Rr^2)$, which is false because of the term $2Mr^3$. So locally, where $dq\ne0$, $(v_\varphi/Y)\,w=\Psi(q)\,dq$ with a function $\Psi$ of one variable. The $(r,y)$ part of $f$ is $d\rho^2\pm dz^2$ plus the contributions of $f(\pp,\cdot)^2/Y$ and $-f(\xi,\cdot)^2/c$. Therefore
+\[g_{ij}=\rho_i\rho_j\pm z_iz_j+J\,\Psi^2q_iq_j,\qquad J=Y+\frac{Y^2\mathcal D}{e^2}\Bigl(1-\frac{\mathcal D}c\Bigr)=\frac{q\,g_{\varphi\varphi}}e-\frac{q^2}c,\]
+where $\rho_i=\partial_i\rho$ and so on. The matrix $g_{ij}-\rho_i\rho_j-J\Psi^2q_iq_j$ has rank at most one. With $\rho^2=Y/k^2$ its determinant is zero if and only if
+\begin{equation}\label{I}\Psi(q)^2\,I=1,\qquad I=J\cdot\Gamma,\qquad \Gamma=|dq|^2+\frac{\<dY,dq\>^2}{4k^2Y-|dY|^2},\end{equation}
+with norms of $g$, provided $4k^2Y\not\equiv|dY|^2$; this is checked below. So $I$ must be a function of $q$, and since $I$ and $q$ are rational functions,
+\begin{equation}\label{cond}dI\wedge dq=0\quad\text{for all }r,y .\end{equation}
+This is a necessary condition without any unknown function. The functions $\Psi$, $v$ need not be analytic.
+
+\subsection{The condition fails for large $r$}\label{larger}
+Let $L$ be the derivative of $\ln I$ with respect to $y$ at fixed $q$, for large $r$ and fixed $y\in(0,1)$. Condition \eqref{cond} says $L=0$. In the following ``free of $y$'' refers to the coefficients of the expansion in $1/r$.
+
+\emph{Case 1: $W=0$, $\gamma \ne0$, $k^2=1$.} Let $\qh=-2Maq/\gamma =\Rr^2/r+2M\Rr/\gamma -a^2y\D/r$. At fixed $q$ we have $dr/dy=a^2/(3r)+O(r^{-2})$. Moreover
+\begin{align*}4Y-|dY|^2&=8Mry^2\Bigl(1+\frac{a^2(6y-4)}{r^2}+O(r^{-3})\Bigr),\\ \<dY,d\qh\>&=6r^3y\Bigl(1+\frac{\alpha_1}r+\frac{\alpha_2+\frac43a^2y}{r^2}+O(r^{-3})\Bigr),\qquad |d\qh|^2=9r^4\Bigl(1+\frac{\alpha_3}r+O(r^{-2})\Bigr)\end{align*}
+with $\alpha_i$ free of $y$. So $\Gamma$ is a constant times $r^5\bigl(1+\frac{\beta_1}r+\frac{\beta_2-\frac{10}3a^2y}{r^2}+O(r^{-3})\bigr)$. Further $-a\,g_{\varphi\varphi}/e=(\qh-2M\Rr/\gamma )/(2M)$. Hence at fixed $q$ the function $J$ changes only by a relative amount $O(r^{-3})$. Together
+\[L=\Bigl(\frac53-\frac{10}3\Bigr)\frac{a^2}{r^2}+O(r^{-3})=-\frac53\,\frac{a^2}{r^2}+O(r^{-3})\ne0 .\]
+
+\emph{Case 2: $W\ne0$, any $\gamma \ne-1$, any $k$.} Here $-Wq=\gamma +\frac{2M}r+\frac{2Ma^2y+\alpha_4}{r^3}+O(r^{-4})$ and $dr/dy=a^2/r+O(r^{-2})$ at fixed $q$. Moreover
+\[|dq|^2=\frac{4M^2}{W^2r^4}\Bigl(1+\frac{\alpha_5}r+\frac{\alpha_6+7a^2y}{r^2}+O(r^{-3})\Bigr).\]
+The leading term of $4k^2Y-|dY|^2$ is $4k^2\gamma /W^2$ if $\gamma \ne0$ and $8k^2M/(W^2r)$ if $\gamma =0$, and the second term of $\Gamma$ is smaller than the first by a factor $O(r^{-3})$. Since $g_{\varphi\varphi}/e=-1/(W+aG/(\Rr+a^2yG))$, the function $J$ changes at fixed $q$ only by a relative amount $O(r^{-4})$. So
+\[L=(-4+7)\frac{a^2}{r^2}+O(r^{-3})=3\,\frac{a^2}{r^2}+O(r^{-3})\ne0 .\]
+
+\emph{Case 3: $W=0$, $k^2\ne1$, any $\gamma \ne-1$.} The leading term of $4k^2Y-|dY|^2$ is $4y(k^2-1)r^2$. At fixed $q$ the coordinate $r$ is constant to leading order, $J$ is free of $y$ to leading order, and $\Gamma$ is, up to a constant factor, a power of $r$ times $(k^2-1+y)/(k^2-1)$. So $L\to1/(k^2-1+y)\ne0$.
+
+\emph{Case 4: $W=\gamma =0$, $k^2=1$.} Now $-aq=\Rr$ and $4Y-|dY|^2=8Mr^3y^2/S$, and one finds $I=\Rr^2\D^2/(M^2a^4)$, that is, $\Psi\,dq=\pm\frac{Ma}{\Rr\D}\,d\Rr$. This is a function of $r$, so \eqref{cond} holds. Then $\eps\,\delta^2=G$, so $\eps=\sgn(Mr)$, and $\delta$, $v_\varphi$, $w$ are determined up to the sign of $v$ and the sign of $\Psi$. These are the two Kerr--Schild forms given in the theorem.
+
+In all cases $4k^2Y-|dY|^2$ has a leading term that is not zero. So \eqref{I} is justified, and $w=0$, which would need $4k^2Y=|dY|^2$, is impossible.
+
+\emph{Case 5: lightlike translation, $c=0$.} Now $f(\xi,\cdot)=-\eps\,\delta\,w$ is constant and not zero, and $w\wedge dq=0$ holds as before. The restriction of $g$ to a curve $q=$ const in the $(r,y)$ plane has only the contribution $d\rho^2$, because the other terms of $f$ and $\vv$ contain the factor $w$. This gives $|dq|^2(4k^2Y-|dY|^2)+\<dY,dq\>^2=0$. For $W=0$ the leading term of the left side, with $\qh$ for $q$, is $36r^6y(k^2-1+y)$; for $W\ne0$ it is $-16M^2k^2/(W^4r^4)$. Neither is zero. This proves Theorem~\ref{B}. \qed
+
+\subsection{Open sets that meet the axis}
+\begin{lemma}\label{axis} Let $U$ be an open set of Kerr that contains a point $p$ of the axis, and $g=\Omega^2(f+\eps\,\vv)$ on $U$ with $f$ flat and $\Omega$, $v$ invariant under $\pp$. Then $\pp$ acts on $f$ as a rotation about an axis, with $k^2=1$.
+\end{lemma}
+\begin{proof} $\pp$ is a Killing field of $f$ that vanishes at $p$, so it is determined by its linear part at $p$. This is an endomorphism $A$ of the tangent space, skew for $f$, and it does not depend on the metric. Since $\pp$ generates rotations by the angle $\varphi$ with period $2\pi$, $A$ has the eigenvalues $\pm i,0,0$. Among the infinitesimal Lorentz transformations only rotations have these eigenvalues: a boost has two real nonzero ones, a null rotation has only the eigenvalue $0$, and a boost combined with a rotation has no eigenvalue $0$.
+\end{proof}
+The elements of the Poincar\'e algebra that commute with this rotation are spanned by the rotation itself and by the translations and the boost of the plane $\Pi$. A combination of the boost and translations of $\Pi$ is a boost about another point.
+\begin{corollary}\label{axiscor} Let $U$ meet the axis, and let $g=f+\eps\,\vv$ on $U$ with $f$ flat and $v$ invariant under $\pt$ and $\pp$. Then either $v$ is null and the form is a Kerr--Schild form, or $v$ has vorticity and $\pt=W\pp+\beta b$ for $f$, with a boost $b$ along the axis and $\beta\ne0$.
+\end{corollary}
+Near a pole of the bifurcation sphere of the horizon $\pt$ has a zero, so there it cannot act as a rotation plus a translation. No form as in Theorem~\ref{B} extends to such a pole.
+
+\begin{remark} Both Killing fields cannot act as translations. Otherwise the numbers $c_{AB}=f(\partial_A,\partial_B)$, $A,B\in\{t,\varphi\}$, are constant, and $\det(g_{AB}-c_{AB})=0$ reads $-\D y-c_{tt}g_{\varphi\varphi}-c_{\varphi\varphi}g_{tt}+2c_{t\varphi}g_{t\varphi}+\det c=0$. At $y=0$ this gives $c_{\varphi\varphi}=0$ and $c_{t\varphi}=0$. What remains, $\D y+c_{tt}g_{\varphi\varphi}=0$, is false.
+\end{remark}
+
+\subsection{The approximate forms}
+We now consider families $f_a$, $v_a$ with the properties of Theorem~\ref{B} and with $k=1$, as formal power series in $a$, and require $g=f+\vv$ only up to terms of order $a^3$. The constants $W$ and $\gamma=c-1$ may be series in $a$ as well. For $a=0$ let the form be \eqref{schw} with constant $\lambda=\sqrt{1+\gamma_0}$, where $\gamma_0=\gamma|_{a=0}\ne-1$.
+\begin{proposition}\label{slow} If such a form exists up to terms of order $a^3$, then $\gamma_0=0$ and $W=O(a^2)$. In particular the slow rotation form of \cite[eqs.~(44)--(47)]{LTV}, which holds to first order in $a$ and is timelike, has no extension to second order in the same ansatz.
+\end{proposition}
+\begin{proof} We expand around \eqref{schw} with $\lambda=\sqrt{1+\gamma}$, which exists for every $\gamma$. So the coefficients below contain $\gamma$, and in those of order $a^2$ one can put $\gamma=\gamma_0$. Let $W=w_1a+O(a^2)$, $g_0=2M/r$, $\mathcal D_0=\gamma +g_0$, $\nu=g_0+w_1r^2$, $\chi =g_0-\nu^2/\mathcal D_0$, and use $x=\cos\theta$, $y=1-x^2$. A prime is $d/dr$. From the $(t,\varphi)$ components
+\[\rho^2=Y=y\bigl(r^2+a^2(1+y\chi)\bigr)+O(a^3),\qquad \delta\,w=dh,\quad z=rx+az_1+a^2z_2,\quad h=h_0(r)+ah_1+a^2h_2 .\]
+Let $A=(\mathcal D_0(1+\gamma )/g_0)^{1/2}$. At first order the $(x,x)$, $(r,x)$ and $(r,r)$ equations give, up to additive constants, $z_1'=\kappa_1/A$ and $h_1=-\kappa_1rx$ with a constant $\kappa_1$. This corresponds to the residual constant $\kappa$ of \cite{LTV}. At second order $(v_\varphi/Y)w$ must be closed, which gives $d\bigl(\nu/(r^2\mathcal D_0)\bigr)\wedge dh_1=0$. The function $\nu/(r^2\mathcal D_0)$ is not constant, so $\kappa_1=0$. The $(x,x)$ and $(r,x)$ equations of second order give
+\[z_2=-\frac{\chi x^3}{2r}+\zeta(r),\qquad h_2=\frac A2\Bigl(\frac \chi r+\frac{\chi '}2\Bigr)x^2-Ar\,\zeta'x+\eta(r).\]
+In the $(r,r)$ equation the coefficient of $x^2$ does not contain $\zeta$ and $\eta$. The equation requires $\mathcal E=0$, where
+\begin{multline*}\mathcal E=\frac{r^2}A\Bigl(A\Bigl(\frac \chi r+\frac{\chi '}2\Bigr)\Bigr)'-\frac{g_0}{1-g_0}+2\chi -2r\chi'\\+\frac{g_0\bigl(g_0+\nu^2-g_0^2-(1+\gamma )\nu^2/\mathcal D_0\bigr)}{(1-g_0)^2}+\frac{g_0(g_0+\nu^2-g_0^2)}{(1-g_0)\mathcal D_0}.\end{multline*}
+This is a rational function of $r$, because $rA'/A=\gamma /(2\mathcal D_0)$. For $w_1=0$ it simplifies to
+\[\mathcal E=\frac{3\gamma ^2g_0\,(3\gamma +2g_0)}{4(\gamma +g_0)^3},\]
+which is zero only if $\gamma=0$. For $w_1\ne0$ and large $r$ the leading terms are $\chi \sim-w_1^2r^4/\gamma $, $\mathcal E\sim\frac92\chi $ if $\gamma \ne0$, and $\chi \sim-w_1^2r^5/(2M)$, $\mathcal E\sim6\chi $ if $\gamma =0$. So $\mathcal E\not\equiv0$.
+\end{proof}
+The near-null form of \cite{LTV} is an expansion in $\gamma $ around the Kerr--Schild form. To first order in $\gamma $ condition \eqref{cond} is satisfied, as it must be. To second order we have only looked at $a=\frac35M$, by an exact calculation at sample points: with $k=1$ and $W=O(\gamma )$ the condition is violated, whatever the coefficients of $W$ are.
+
+\section{Steady, axisymmetric conformal forms}\label{secC}
+\begin{proof}[Proof of Theorem~\ref{C}] Let $\Theta=\Omega^{-2}$, so $\Theta g=f+\eps\,\vv$, and $\pt$, $\pp$ are commuting Killing fields of $f$. As above, $f=f_\Pi+d\rho^2+\rho^2d\psi^2$, $\pp=k\partial_\psi$, $\pt=W\pp+\xi$, where $\xi$ is a translation of $\Pi$ or $\beta\ne0$ times a boost of $\Pi$ about a point, or zero. Let $Y=k^2\rho^2$ and $X=-f(\xi,\xi)$. In the case of a boost $f_\Pi=\pm(-\zeta^2d\tau^2+d\zeta^2)$, $\xi=\beta\partial_\tau$ and $X=\pm\beta^2\zeta^2$. For a translation put $\beta=0$.
+
+\emph{The form of $v$.} Invariance and $v\wedge dv=0$ give $v_\varphi\,dv_t=v_t\,dv_\varphi$. On a smaller open set either $v_t=v_\varphi=0$, or $(v_t,v_\varphi)=N\,(p_t,p_\varphi)$ with constants $p_t,p_\varphi$, $N\ne0$. If $v_\varphi=0$, then $\Theta g_{t\varphi}=WY$ and $\Theta g_{\varphi\varphi}=Y$, so $g_{t\varphi}/g_{\varphi\varphi}=W$ is constant, which is false. So we can take $p=(m,1)$, and then $v\wedge dv=0$ gives $v=N(m\,dt+d\varphi+dV)$ with a function $V(r,y)$. Let $s=m-W$, $g_1=g_{t\varphi}-Wg_{\varphi\varphi}$, $g_2=g_{tt}-2Wg_{t\varphi}+W^2g_{\varphi\varphi}$. The $(t,\varphi)$ components are
+\begin{equation}\label{conftp}\Theta g_{\varphi\varphi}=Y+\eps N^2,\qquad\Theta g_1=\eps N^2s,\qquad\Theta g_2=-X+\eps N^2s^2 .\end{equation}
+If $s=0$, then $g_1=0$, which is false as before. If $X=0$ on an open set (this includes $\xi=0$ and lightlike translations), then $g_2=s\,g_1$, which is false at $y=0$, where $g_2=g_{tt}\not\equiv0$ and $g_1=0$.
+
+\emph{Case $dV\ne0$.} The components $(t,j)$ and $(\varphi,j)$ give
+\[\tfrac1k\,d\psi=d\varphi+W\,dt-\eps\frac{N^2}Y\,dV,\qquad f(\xi,\cdot)=-X\Bigl(dt+\eps\,s\,\frac{N^2}X\,dV\Bigr).\]
+For a boost $f(\xi,\cdot)=-\frac X\beta\,d\tau$, for a translation $f(\xi,\cdot)$ is closed and $X$ is constant. In both cases $N^2/Y$ and $N^2/X$ are functions of $V$. By \eqref{conftp} the quotients $g_1/g_{\varphi\varphi}$ and $g_2/g_{\varphi\varphi}$, and so $\omega=g_{t\varphi}/g_{\varphi\varphi}$ and $g_{tt}/g_{\varphi\varphi}$, are functions of $V$. But $g_{tt}/g_{\varphi\varphi}=\omega^2-\D y/g_{\varphi\varphi}^2$, and near the axis $\omega=-2Mar/\Rr^2+O(y)$ and $\D y/g_{\varphi\varphi}^2=\D/(y\Rr^2)+O(1)$. So
+\[d\omega\wedge d\Bigl(\frac{g_{tt}}{g_{\varphi\varphi}}\Bigr)=\Bigl(-2Ma\,\Bigl(\frac r{\Rr^2}\Bigr)'\,\frac{\D}{\Rr^2\,y^2}+O(y^{-1})\Bigr)\,dr\wedge dy\ne0,\]
+a contradiction.
+
+\emph{Case $dV=0$ on an open set.} Then $\Theta g_{ij}dx^idx^j=d\rho^2\pm d\zeta^2$, with $\zeta$ a linear coordinate of $\Pi$ if $\xi$ is a translation. So $d\rho$ and $d\zeta$ are orthogonal for $g$, $|d\rho|^2=\Theta$ and $|d\zeta|^2=\pm\Theta$. By \eqref{conftp} $Y=\Theta a_1$ and $X=\Theta b_1$ with $a_1=g_{\varphi\varphi}-g_1/s$ and $b_1=s\,g_1-g_2$. Hence $|d\ln Y|^2=4\Theta/\rho^2=4k^2/a_1$ and $|d\ln|X||^2=4\beta^2/b_1$, and
+\begin{equation}\label{static}\Bigl|d\ln\frac{a_1}{b_1}\Bigr|^2=\frac{4k^2}{a_1}+\frac{4\beta^2}{b_1}.\end{equation}
+The unknown $\Theta$ has dropped out, and \eqref{static} is an identity between rational functions. For $y\to0$ we have $b_1\to-g_{tt}|_{y=0}\not\equiv0$ and $a_1=yA_0(r)+O(y^2)$ with $A_0=\Rr(1+W/s)+2Mar/(s\Rr)$. The terms of order $1/y$ are $4/\Rr$ on the left and $4k^2/A_0$ on the right. So $A_0=k^2\Rr$, that is, $1+\frac Ws+\frac{2Mar}{s\,\Rr^2}=k^2$ for all $r$. This is false.
+\end{proof}
+
+\section{Schwarzschild}\label{secD}
+\begin{proof}[Proof of Theorem~\ref{D}] We use the notation of the proof of Lemma~\ref{pont} with $\kappa=0$, $\Lambda=0$, $\sigma=-1$. Since $f$ is Lorentzian and $h$ is positive, $\mu>0$; so $\mu=\lambda^2$. We have $E=P=D=-(1-\frac1\mu)\adj K$, and $\tr E=0$ gives $\tr\adj K=0$. The trace of \eqref{codazzi} gives $K\ell=(\tr K)\,\ell$.
+
+\emph{Step 1: $H=0$ and $\ell=0$.} Suppose $\ell\ne0$ at a point. Then $\ell$ is an eigenvector of $K$ with eigenvalue $s_1=\tr K$, so the other two satisfy $s_2+s_3=0$, and $\tr\adj K=s_1(s_2+s_3)+s_2s_3=0$ gives $s_2=s_3=0$. Then $\adj K=0$ and $H=0$, so the Weyl tensor vanishes at this point. This is false for Schwarzschild. So $\ell=0$, and by \eqref{codazzi} $H=0$.
+
+\emph{Step 2.} For any unit timelike $u$ one has $E+iH=\frac M{r^3}(1-3\,n\otimes n)$ with a complex vector $n$ orthogonal to $u$, $n\cdot n=1$. If $H=0$, then $n\otimes n$ is real, so $n$ is real, and this means that $u$ lies in the $(t,r)$ plane. So $\partial_\theta$ and $\pp$ are tangent to $\Sigma$. Because of $\ell=0$, $\lambda$ is a function of $(t,r)$. The eigenvalue of $K$ in the directions of the sphere is $u(r)/r$, so $u(r)^2/r^2=\frac{2M}{r^3}\bigl(1-\frac1\mu\bigr)^{-1}$. Hence $\mu>1$, which means $\eps=1$, and $u$ and $v$ depend on $(t,r)$ only.
+
+\emph{Step 3.} Now $f=f_2+r^2(d\theta^2+\sin^2\theta\,d\varphi^2)$ with a metric $f_2$ in the variables $(t,r)$. The curvature of such a metric is zero only if the Hessian of $r$ for $f_2$ is zero and $|dr|^2=1$. So $dr$ is parallel and $f_2=dr^2-b^2$, where $b$ is a unit covector orthogonal to $dr$. It is parallel as well, so $db=0$ and $b=dT$. Let $dT=\lambda_1dt+C\,dr$. The metric $g-f=\vv$ has rank one if and only if $(\lambda_1^2-F)(F^{-1}+C^2-1)=\lambda_1^2C^2$, that is $C^2=(1-F)(\lambda_1^2-F)/F^2$. One finds $g(v,v)=1-\lambda_1^2$, so $\lambda_1^2=\mu=\lambda^2>1$. This is \eqref{schw}.
+
+\emph{Step 4.} $dT$ is closed if and only if $d\lambda\wedge(dt+\partial_\lambda C\,dr)=0$. If $\lambda$ is not constant on an open set, then $d\lambda\ne0$ on a dense open subset of it. There $d(t+\partial_\lambda Q)\wedge d\lambda=0$, so $t+\partial_\lambda Q$ is a function $\Phi'(\lambda)$, and $T=\lambda t+Q-\Phi(\lambda)$ up to a constant. Conversely, if $dT$ is closed, then $f$ is flat, and $\vv=g-f$ defines $v$ in terms of $dt$ and $dr$ with coefficients that depend on $(t,r)$. So $v\wedge dv=0$.
+\end{proof}
+Step 1 also gives a second proof of Theorem~\ref{A} for timelike $v$: there $H=0$ for the observers $u$, so $\Psi_2^2$ would be real. The formula \eqref{schw} with $F<\lambda^2<1$ gives forms with $v$ spacelike, and $\lambda=1$ gives the Kerr--Schild form. We do not claim that the list is complete for spacelike $v$.
+
+\section*{Programs}
+The folder \texttt{programs} of the repository
+\begin{center}\url{https://github.com/arhancanli/quantavane-kerr-gordon}\end{center}
+contains four programs in exact rational arithmetic. They test \eqref{key}, \eqref{kerrpont}, \eqref{I} and \eqref{cond}, the leading terms of Section~\ref{larger}, Proposition~\ref{slow}, \eqref{static}, the limits on the axis, and the forms of Theorem~\ref{D} with the full curvature tensor. Each contains controls: constructed metrics that have the form in question and must be accepted, and changed ones that must be rejected. The proofs do not depend on the programs. Only the sentence on the near-null form for $a=\frac35M$ rests on a calculation.
+
+\section*{Statement on the use of artificial intelligence, and status}
+Artificial intelligence was used for assistance. The author takes responsibility for the content. The paper has not been peer reviewed. The proofs have not been formalized in a proof assistant.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{1pt}
+\bibitem{AY} S.~Alexander, N.~Yunes, Chern--Simons modified general relativity, Phys.\ Rept.\ 480 (2009) 1--55, arXiv:0907.2562.
+\bibitem{AA} E.~\'Alvarez, J.~Anero, Generalized Kerr--Schild gauge, Phys.\ Lett.\ B 878 (2026) 140495, arXiv:2512.17369.
+\bibitem{BLV} C.~Barcel\'o, S.~Liberati, M.~Visser, Analogue gravity, Living Rev.\ Rel.\ 14 (2011) 3, arXiv:gr-qc/0505065.
+\bibitem{DF} A.~De~Felice, F.~Larrouturou, S.~Mukohyama, M.~Oliosi, On the absence of conformally flat slicings of the Kerr spacetime, Phys.\ Rev.\ D 100 (2019) 124044, arXiv:1908.03456.
+\bibitem{GP} A.~Garat, R.~H.~Price, Nonexistence of conformally flat slices of the Kerr spacetime, Phys.\ Rev.\ D 61 (2000) 124011, arXiv:gr-qc/0002013.
+\bibitem{GL} L.~Giacomelli, S.~Liberati, Rotating black hole solutions in relativistic analogue gravity, Phys.\ Rev.\ D 96 (2017) 064014, arXiv:1705.05696.
+\bibitem{Go} W.~Gordon, Zur Lichtfortpflanzung nach der Relativit\"atstheorie, Ann.\ Phys.\ (Leipzig) 72 (1923) 421--456.
+\bibitem{Ke} R.~P.~Kerr, Gravitational field of a spinning mass as an example of algebraically special metrics, Phys.\ Rev.\ Lett.\ 11 (1963) 237--238.
+\bibitem{KS} R.~P.~Kerr, A.~Schild, Some algebraically degenerate solutions of Einstein's gravitational field equations, Proc.\ Symp.\ Appl.\ Math.\ 17 (1965) 199--209.
+\bibitem{LSTV} S.~Liberati, S.~Schuster, G.~Tricella, M.~Visser, Vorticity in analogue spacetimes, Phys.\ Rev.\ D 99 (2019) 044025, arXiv:1802.04785.
+\bibitem{LTV} S.~Liberati, G.~Tricella, M.~Visser, Towards a Gordon form of the Kerr spacetime, Class.\ Quant.\ Grav.\ 35 (2018) 155004, arXiv:1803.03933.
+\bibitem{LC1} J.~Llosa, J.~Carot, Flat deformation theorem and symmetries in spacetime, Class.\ Quant.\ Grav.\ 26 (2009) 055013, arXiv:0809.1030.
+\bibitem{LC2} J.~Llosa, J.~Carot, Flat deformation of a spacetime admitting two commuting Killing fields, Class.\ Quant.\ Grav.\ 27 (2010) 245006, arXiv:0907.3608.
+\bibitem{Ro} K.~Rosquist, A moving medium simulation of Schwarzschild black hole optics, Gen.\ Rel.\ Grav.\ 36 (2004) 1977--1982, arXiv:gr-qc/0309104.
+\bibitem{St} H.~Stephani, D.~Kramer, M.~MacCallum, C.~Hoenselaers, E.~Herlt, Exact Solutions of Einstein's Field Equations, 2nd ed., Cambridge University Press, 2003.
+\bibitem{Un} W.~G.~Unruh, Experimental black-hole evaporation?, Phys.\ Rev.\ Lett.\ 46 (1981) 1351--1353.
+\bibitem{K1} J.~A.~Valiente Kroon, On the nonexistence of conformally flat slices in the Kerr and other stationary spacetimes, Phys.\ Rev.\ Lett.\ 92 (2004) 041101, arXiv:gr-qc/0310048.
+\bibitem{K2} J.~A.~Valiente Kroon, Asymptotic expansions of the Cotton--York tensor on slices of stationary spacetimes, Class.\ Quant.\ Grav.\ 21 (2004) 3237--3250, arXiv:gr-qc/0402033.
+\bibitem{VL} M.~Visser, S.~Liberati, Painlev\'e--Gullstrand coordinates versus Kerr spacetime geometry, Gen.\ Rel.\ Grav.\ 54 (2022) 145, arXiv:2210.11057.
+\bibitem{VM} M.~Visser, C.~Molina-Par\'is, Acoustic geometry for general relativistic barotropic irrotational fluid flow, New J.\ Phys.\ 12 (2010) 095014, arXiv:1001.1310.
+\bibitem{VW} M.~Visser, S.~Weinfurtner, Vortex geometry for the equatorial slice of the Kerr black hole, Class.\ Quant.\ Grav.\ 22 (2005) 2493--2510, arXiv:gr-qc/0409014.
+\end{thebibliography}
+\end{document}
