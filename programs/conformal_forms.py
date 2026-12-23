@@ -1,4 +1,4 @@
-# Theorem 3. Exact rational arithmetic. Coordinates (r, y), y = sin^2(theta).
+# Theorem 4. Exact rational arithmetic. Coordinates (r, y), y = sin^2(theta).
 # g = Omega^2 (f + eps v v), v_t : v_phi = m : 1 constant, v = N (m dt + dphi + dU), d_phi = k (rotation of f), d_t = W d_phi + xi, xi a translation or a boost.
 # Case dU != 0 needs d(g_tp/g_pp) ^ d(g_tt/g_pp) = 0.  Case dU = 0 needs |d ln(a1/b1)|^2 = 4 k^2/a1 + 4 beta^2/b1 with constants k^2, beta^2.
 import random

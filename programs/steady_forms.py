@@ -1,4 +1,4 @@
-# Theorem 2 and Proposition 8. Exact rational arithmetic. Coordinates (r, y), y = sin^2(theta).
+# Theorem 2 and Proposition 9. Exact rational arithmetic. Coordinates (r, y), y = sin^2(theta).
 # Steady, axisymmetric strict form g = f + eps v v with d_phi = k (rotation of f), d_t = W d_phi + (translation xi of f), f(xi, xi) = -c2.
 # Necessary condition: dI ^ dq = 0 for the two rational functions q and I below.
 import random
@@ -33,14 +33,14 @@ def second_order(M, tau, lam, x0, w1):
     g = 2*M/r; u = g + w1*r*r; H = g - u*u/(K + g); d0 = (K + g).sqrt(); w0 = (g*c2).sqrt()/(1 - g); A = d0*(g*c2).sqrt()/g
     z = r*x - a*a*H*x*x*x/(2*r); h2 = A*x*x*(H/r + H.d(1)/2)/2; wr = (d0*w0 + a*a*h2.d(1))/de; wx = a*a*h2.d(2)/de
     res = (s/(1 - x*x) - rho.d(2)*rho.d(2) - z.d(2)*z.d(2) - N*wx*wx, -1*rho.d(1)*rho.d(2) - z.d(1)*z.d(2) - N*wr*wx, s/De - rho.d(1)*rho.d(1) - z.d(1)*z.d(1) - N*wr*wr)
-    E = (r*r/A)*(A*(H/r + H.d(1)/2)).d(1) - (g/(1 - g) - 2*H + 2*r*H.d(1) - g*(g + u*u - g*g - c2*u*u/(K + g))/(1 - g)/(1 - g) - g*(g + u*u - g*g)/(1 - g)/(K + g))
+    E = (r*r/A)*(A*(H/r + H.d(1)/2)).d(1) - 2*r*H.d(1) + 2*H - K*g/(K + g)
     P = Ring((1, 2), 2)              # orders a^0 and a^1 must vanish as well; what is returned is the coefficient of a^2, up to order (1, 2) in (r, x)
     assert all(t.at(n, i, j) == 0 for t in res for n in (0, 1) for i in (0, 1) for j in range(2 - i))
     return [S(P, {(i, j): t.at(2, i, j) for i, j in P.mons if i + j < 2}) for t in res] + [r0, E.at()]
 def rest_ratio(M, K, w1, r0):
     """E/H at r0; A enters only through r A'/A = K/(2 (K + g))"""
-    r = T.var(0, r0); g = 2*M/r; u = g + w1*r*r; D0 = K + g; H = g - u*u/D0; P = H + r*H.d(0)/2; c2 = 1 + K
-    E = P*K/(2*D0) + r*P.d(0) - P - (g/(1 - g) - 2*H + 2*r*H.d(0) - g*(g + u*u - g*g - c2*u*u/D0)/(1 - g)/(1 - g) - g*(g + u*u - g*g)/(1 - g)/D0)
+    r = T.var(0, r0); g = 2*M/r; u = g + w1*r*r; D0 = K + g; H = g - u*u/D0; P = H + r*H.d(0)/2
+    E = P*K/(2*D0) + r*P.d(0) - P - 2*r*H.d(0) + 2*H - K*g/D0
     return E.at()/H.at()
 if __name__ == '__main__':
     rep = Report(); M = Q(1); rnd = random.Random(3); big = Q(10**9)

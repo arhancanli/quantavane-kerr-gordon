@@ -22,9 +22,11 @@ jobs:
           python-version: '3.12'
       - name: The identity behind Theorem 1 and the Pontryagin density of Kerr
         run: ./run_and_check.sh python3 hypersurface_identity.py
-      - name: Steady forms (Theorem 2, Proposition 8)
+      - name: Steady forms (Theorem 2, Proposition 9)
         run: ./run_and_check.sh python3 steady_forms.py
-      - name: Conformal forms (Theorem 3)
+      - name: Open sets that meet the axis (Theorem 3)
+        run: ./run_and_check.sh python3 axis_forms.py
+      - name: Conformal forms (Theorem 4)
         run: ./run_and_check.sh python3 conformal_forms.py
-      - name: Schwarzschild (Theorem 4)
+      - name: Schwarzschild (Theorem 5)
         run: ./run_and_check.sh python3 schwarzschild_forms.py

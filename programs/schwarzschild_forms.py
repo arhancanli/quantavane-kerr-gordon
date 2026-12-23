@@ -1,4 +1,4 @@
-# Theorem 4. Exact rational arithmetic. Coordinates (t, phi, r, x = cos theta), F = 1 - 2M/r, f = -b^2 + dr^2 + r^2 dOmega^2, b = lam dt + C dr,
+# Theorem 5. Exact rational arithmetic. Coordinates (t, phi, r, x = cos theta), F = 1 - 2M/r, f = -b^2 + dr^2 + r^2 dOmega^2, b = lam dt + C dr,
 # C = s sqrt(2M/r) sqrt(lam^2 - F)/F. lam(t, r) constant or a solution of lam_r = C_lam(r, lam) lam_t (the envelope family).
 from series import Q, Ring, S, riemann, jets, Report
 T = Ring((3, 3), 3); T3 = Ring((2, 2, 2), 2)

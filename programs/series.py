@@ -1,5 +1,5 @@
 # Truncated power series with exact rational coefficients, and the curvature tensor of a metric given by its 2-jet at a point.
-# Shared by the four programs. No floating point.
+# Shared by the five programs. No floating point.
 from fractions import Fraction as Q
 
 class Ring:
