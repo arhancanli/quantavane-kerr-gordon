@@ -12,6 +12,7 @@ license: CC-BY-4.0
 repository-code: "https://github.com/arhancanli/quantavane-kerr-gordon"
 preferred-citation:
   type: article
+  status: preprint
   title: "Obstructions to a Gordon form of the Kerr metric"
   authors:
     - family-names: Canli
