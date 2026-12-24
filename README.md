@@ -1,6 +1,6 @@
 # Obstructions to a Gordon form of the Kerr metric
 
-**Arhan Canli** (Quantavane). Preprint, version 1.1, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 1.2, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 A metric is in Gordon form if it is g = f + v⊗v with f flat and v a timelike one-form. This is the metric seen by light in a moving medium, and up to a factor the metric seen by sound in a relativistic fluid. The Schwarzschild metric has such a form. For the Kerr metric of a rotating black hole Liberati, Tricella and Visser found two approximate ones in 2018 and suggested that an exact one exists ([arXiv:1803.03933](https://arxiv.org/abs/1803.03933)).
 
@@ -42,9 +42,10 @@ Theorems 1 to 3 are about the metric itself, without a free factor in front. For
 - The conformal form without vorticity, if Ω or v is not invariant, or if the axial field does not act as a rotation.
 
 ## Credits
-That vorticity is needed was concluded by Liberati, Tricella and Visser from their approximate forms. Theorems 1 and 4 prove it in the classes stated there. The steady forms of Schwarzschild with constant speed of light are due to Rosquist ([arXiv:gr-qc/0309104](https://arxiv.org/abs/gr-qc/0309104)). The case of closed v in Theorem 1 follows from a theorem of E. Kasner (Amer. J. Math. 43 (1921) 126), as quoted in Paston and Sheykin ([arXiv:1306.4826](https://arxiv.org/abs/1306.4826)); we could not open his article. Apart from this case we found no earlier proof of Theorems 1 to 4. The search is described in Section 1.3 of the paper; it was limited.
+That vorticity is needed was concluded by Liberati, Tricella and Visser from their approximate forms. Theorems 1 and 4 prove it in the classes stated there. The steady forms of Schwarzschild with constant speed of light are due to Rosquist ([arXiv:gr-qc/0309104](https://arxiv.org/abs/gr-qc/0309104)). The case of closed v in Theorem 1 follows from a theorem of E. Kasner (Amer. J. Math. 43 (1921) 126), as quoted in Paston and Sheykin ([arXiv:1306.4826](https://arxiv.org/abs/1306.4826)); we could not open Kasner's article. Apart from this case we found no earlier proof of Theorems 1 to 4. The search is described in Section 1.3 of the paper; it was limited.
 
 ## Versions
+- **1.2** (24 December 2026): wording only; no statement, proof, number or program is changed.
 - **1.1** (24 December 2026): Kasner's theorem is credited. The theorems, the proofs and the programs are unchanged.
 - **1.0** (23 December 2026): first version.
 
