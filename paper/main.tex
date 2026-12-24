@@ -9,12 +9,12 @@
 \emergencystretch=1.5em
 \title{Obstructions to a Gordon form of the Kerr metric}
 \author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
-\date{Preprint, version 1.0, 23 December 2026}
+\date{Preprint, version 1.1, 24 December 2026}
 \begin{document}
 \maketitle
 
 \begin{abstract}
-A metric is in Gordon form if it is $f+v\otimes v$ with $f$ flat and $v$ a timelike one-form. Liberati, Tricella and Visser found approximate Gordon forms of the Kerr metric and suggested that an exact one exists. We prove that on no open set of the Kerr spacetime ($M$, $a$ nonzero) the metric is $f\pm v\otimes v$ with $v$ free of vorticity; no symmetry and no causal type of $v$ is assumed. Now let $v$, possibly with vorticity, be smooth and invariant under the two Killing fields. On connected open sets that meet the axis the Kerr--Schild form, with $v$ null, is then the only form $f\pm v\otimes v$. On other open sets we prove this if the axial field acts on $f$ as a rotation and the stationary one as a translation plus a uniform rotation. This excludes an exact form within the ansatz of these authors, and we show that within it their approximate form for slow rotation does not extend to second order in $a$. If $v$ and the conformal factor are invariant and the axial field acts on $f$ as a rotation, then Kerr is not conformal to $f\pm v\otimes v$ with $v$ free of vorticity either. So Kerr is not the acoustic metric of a steady, irrotational flow of a relativistic fluid on flat spacetime that is axisymmetric about the same axis. For Schwarzschild we list all forms with $v$ timelike and free of vorticity. Gordon forms of Kerr with vorticity that do not share the symmetry, and some classes of invariant forms away from the axis, are not excluded. The paper has not been peer reviewed.
+A metric is in Gordon form if it is $f+v\otimes v$ with $f$ flat and $v$ a timelike one-form. Liberati, Tricella and Visser found approximate Gordon forms of the Kerr metric and suggested that an exact one exists. We prove that on no open set of the Kerr spacetime ($M$, $a$ nonzero) the metric is $f\pm v\otimes v$ with $v$ free of vorticity; no symmetry and no causal type of $v$ is assumed. (For closed $v$ this follows from a theorem of Kasner from 1921.) Now let $v$, possibly with vorticity, be smooth and invariant under the two Killing fields. On connected open sets that meet the axis the Kerr--Schild form, with $v$ null, is then the only form $f\pm v\otimes v$. On other open sets we prove this if the axial field acts on $f$ as a rotation and the stationary one as a translation plus a uniform rotation. This excludes an exact form within the ansatz of these authors, and we show that within it their approximate form for slow rotation does not extend to second order in $a$. If $v$ and the conformal factor are invariant and the axial field acts on $f$ as a rotation, then Kerr is not conformal to $f\pm v\otimes v$ with $v$ free of vorticity either. So Kerr is not the acoustic metric of a steady, irrotational flow of a relativistic fluid on flat spacetime that is axisymmetric about the same axis. For Schwarzschild we list all forms with $v$ timelike and free of vorticity. Gordon forms of Kerr with vorticity that do not share the symmetry, and some classes of invariant forms away from the axis, are not excluded. The paper has not been peer reviewed.
 \end{abstract}
 
 \section{The question and the results}
@@ -64,7 +64,9 @@ The forms with constant $\lambda$ are known \cite{Ro}, \cite[Section~3.4]{LTV}; 
 
 \emph{Other deformations of flat metrics.} \'Alvarez and Anero \cite{AA} study $\bar g+\vv$ for $v$ of constant norm and Ricci flat $\bar g$. Under the assumption that $\vv$ satisfies the Fierz--Pauli equation they obtain that $v$ must be closed for the new metric to be Ricci flat. By Theorem~\ref{A} such deformations of a flat metric never give Kerr. Llosa and Carot \cite{LC1,LC2} prove that every analytic Lorentzian metric is $\alpha f+\beta H$ locally, with $f$ flat and $H$ a projector of rank two, and that symmetries can be kept. Here the rank is one.
 
-We found no earlier proof of Theorems~\ref{A}--\ref{C} and no earlier list as in Theorem~\ref{D}. Our search covered the papers that cite \cite{LTV} (14 in the INSPIRE database on 23 December 2026, most of them by title only) and the papers quoted here.
+\emph{Embedding in five dimensions.} If $v$ is closed, locally $v=d\phi$, then $f+\eps\,\vv$ is the metric of the hypersurface $w=\phi$ in the flat five-dimensional space with the metric $f+\eps\,dw^2$. By a theorem of Kasner \cite{Kas} (1921), as quoted in \cite[Section~1]{PS}, a vacuum metric that is not flat has no such embedding. So for closed $v$ Theorem~\ref{A} is known, and it holds for every vacuum metric that is not flat, not only for Kerr. We could not open Kasner's article. The reason is short. The hypersurface has a unit normal because its metric $g$ is non-degenerate, also where $d\phi$ is null. Let $A$ be its second fundamental form, read as a $g$-symmetric endomorphism. If $g$ is Ricci flat, the Gauss equation gives $A^2=(\operatorname{tr}A)\,A$. If $\operatorname{tr}A\ne0$, then $A/\operatorname{tr}A$ is a projection of trace one. If $\operatorname{tr}A=0$, then $g(Au,Aw)=g(A^2u,w)=0$, so the image of $A$ is totally null and in Lorentzian signature has dimension at most one. In both cases $A$ has rank at most one, and the Gauss equation gives zero curvature. What Theorem~\ref{A} adds is the case $v\wedge dv=0$ with $dv\ne0$. Version 1.0 of this paper did not mention Kasner's theorem.
+
+Apart from the case of closed $v$ in Theorem~\ref{A} we found no earlier proof of Theorems~\ref{A}--\ref{C}, and no earlier list as in Theorem~\ref{D}. Our search covered the papers that cite \cite{LTV} (14 in the INSPIRE database on 23 December 2026, most of them by title only) and the papers quoted here.
 
 \subsection{What stays open}\label{open}
 The theorems do not say that Kerr has no Gordon form. The following cases are open, as far as we know.
@@ -244,6 +246,9 @@ The folder \texttt{programs} of the repository
 \begin{center}\url{https://github.com/arhancanli/quantavane-kerr-gordon}\end{center}
 contains five programs in exact rational arithmetic. They test \eqref{key}, \eqref{kerrpont}, \eqref{I} and \eqref{cond}, the leading terms of Section~\ref{larger}, the equations \eqref{a1}--\eqref{a4} on the axis and the expansions of Section~\ref{secE}, Proposition~\ref{slow}, \eqref{static}, the limits on the axis, and the forms of Theorem~\ref{D} with the full curvature tensor. Each contains controls: constructed metrics that have the form in question and must be accepted, and changed ones that must be rejected. The proofs do not depend on the programs. Only the sentence on the near-null form for $a=\frac35M$ rests on a calculation.
 
+\section*{Versions}
+Version 1.0, 23 December 2026: first version. Version 1.1, 24 December 2026: the theorem of Kasner, which contains the case of closed $v$ in Theorem~\ref{A}, is credited. The theorems, their numbers, the proofs and the programs are unchanged.
+
 \section*{Statement on the use of artificial intelligence, and status}
 Artificial intelligence was used for assistance. The author takes responsibility for the content. The paper has not been peer reviewed. The proofs have not been formalized in a proof assistant.
 
@@ -255,12 +260,14 @@ Artificial intelligence was used for assistance. The author takes responsibility
 \bibitem{GP} A.~Garat, R.~H.~Price, Nonexistence of conformally flat slices of the Kerr spacetime, Phys.\ Rev.\ D 61 (2000) 124011, arXiv:gr-qc/0002013.
 \bibitem{GL} L.~Giacomelli, S.~Liberati, Rotating black hole solutions in relativistic analogue gravity, Phys.\ Rev.\ D 96 (2017) 064014, arXiv:1705.05696.
 \bibitem{Go} W.~Gordon, Zur Lichtfortpflanzung nach der Relativit\"atstheorie, Ann.\ Phys.\ (Leipzig) 72 (1923) 421--456.
+\bibitem{Kas} E.~Kasner, The impossibility of Einstein fields immersed in flat space of five dimensions, Amer.\ J.\ Math.\ 43 (1921) 126--129.
 \bibitem{Ke} R.~P.~Kerr, Gravitational field of a spinning mass as an example of algebraically special metrics, Phys.\ Rev.\ Lett.\ 11 (1963) 237--238.
 \bibitem{KS} R.~P.~Kerr, A.~Schild, Some algebraically degenerate solutions of Einstein's gravitational field equations, Proc.\ Symp.\ Appl.\ Math.\ 17 (1965) 199--209.
 \bibitem{LSTV} S.~Liberati, S.~Schuster, G.~Tricella, M.~Visser, Vorticity in analogue spacetimes, Phys.\ Rev.\ D 99 (2019) 044025, arXiv:1802.04785.
 \bibitem{LTV} S.~Liberati, G.~Tricella, M.~Visser, Towards a Gordon form of the Kerr spacetime, Class.\ Quant.\ Grav.\ 35 (2018) 155004, arXiv:1803.03933.
 \bibitem{LC1} J.~Llosa, J.~Carot, Flat deformation theorem and symmetries in spacetime, Class.\ Quant.\ Grav.\ 26 (2009) 055013, arXiv:0809.1030.
 \bibitem{LC2} J.~Llosa, J.~Carot, Flat deformation of a spacetime admitting two commuting Killing fields, Class.\ Quant.\ Grav.\ 27 (2010) 245006, arXiv:0907.3608.
+\bibitem{PS} S.~A.~Paston, A.~A.~Sheykin, Embeddings for solutions of Einstein equations, Theor.\ Math.\ Phys.\ 175 (2013) 806--815, arXiv:1306.4826.
 \bibitem{Ro} K.~Rosquist, A moving medium simulation of Schwarzschild black hole optics, Gen.\ Rel.\ Grav.\ 36 (2004) 1977--1982, arXiv:gr-qc/0309104.
 \bibitem{St} H.~Stephani, D.~Kramer, M.~MacCallum, C.~Hoenselaers, E.~Herlt, Exact Solutions of Einstein's Field Equations, 2nd ed., Cambridge University Press, 2003.
 \bibitem{Un} W.~G.~Unruh, Experimental black-hole evaporation?, Phys.\ Rev.\ Lett.\ 46 (1981) 1351--1353.

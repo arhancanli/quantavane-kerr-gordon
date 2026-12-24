@@ -1,4 +1,4 @@
-Programs for "Obstructions to a Gordon form of the Kerr metric" (Arhan Canli, Quantavane), version 1.0
+Programs for "Obstructions to a Gordon form of the Kerr metric" (Arhan Canli, Quantavane), version 1.1; the programs are those of version 1.0
 
 Python 3.9 or newer, no other packages. All calculations use exact rational numbers. Run everything inside this folder.
 Each program needs about one second or less on one core of a laptop. The last line is RESULT ALL CHECKS PASSED, or the number of

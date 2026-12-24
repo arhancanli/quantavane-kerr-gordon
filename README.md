@@ -1,6 +1,6 @@
 # Obstructions to a Gordon form of the Kerr metric
 
-**Arhan Canli** (Quantavane). Preprint, version 1.0, 23 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 1.1, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 A metric is in Gordon form if it is g = f + v⊗v with f flat and v a timelike one-form. This is the metric seen by light in a moving medium, and up to a factor the metric seen by sound in a relativistic fluid. The Schwarzschild metric has such a form. For the Kerr metric of a rotating black hole Liberati, Tricella and Visser found two approximate ones in 2018 and suggested that an exact one exists ([arXiv:1803.03933](https://arxiv.org/abs/1803.03933)).
 
@@ -9,7 +9,7 @@ The paper proves that several classes of such forms do not exist. It does **not*
 ## Results
 Kerr with M ≠ 0 and a ≠ 0, on any open set, however small. "Free of vorticity" means v ∧ dv = 0.
 
-**Theorem 1.** Kerr is not f ± v⊗v with f flat and v free of vorticity. No symmetry is assumed, and v can be timelike, spacelike or null.
+**Theorem 1.** Kerr is not f ± v⊗v with f flat and v free of vorticity. No symmetry is assumed, and v can be timelike, spacelike or null. For closed v this was known: f ± v⊗v is then the metric of a hypersurface of a flat space of five dimensions, and by a theorem of E. Kasner (1921) a vacuum metric that is not flat has no such embedding. That theorem holds for every vacuum metric, not only for Kerr. What Theorem 1 adds is the case v ∧ dv = 0 with dv ≠ 0.
 
 **Theorem 2.** Let v, with or without vorticity, be invariant under the two Killing fields, the axial one acting on f as a rotation and the stationary one as a translation plus a uniform rotation. Then the Kerr-Schild form, with v null, is the only one.
 
@@ -42,7 +42,11 @@ Theorems 1 to 3 are about the metric itself, without a free factor in front. For
 - The conformal form without vorticity, if Ω or v is not invariant, or if the axial field does not act as a rotation.
 
 ## Credits
-That vorticity is needed was concluded by Liberati, Tricella and Visser from their approximate forms. Theorems 1 and 4 prove it in the classes stated there. The steady forms of Schwarzschild with constant speed of light are due to Rosquist ([arXiv:gr-qc/0309104](https://arxiv.org/abs/gr-qc/0309104)). We found no earlier proof of Theorems 1 to 4. The search is described in Section 1.3 of the paper; it was limited.
+That vorticity is needed was concluded by Liberati, Tricella and Visser from their approximate forms. Theorems 1 and 4 prove it in the classes stated there. The steady forms of Schwarzschild with constant speed of light are due to Rosquist ([arXiv:gr-qc/0309104](https://arxiv.org/abs/gr-qc/0309104)). The case of closed v in Theorem 1 follows from a theorem of E. Kasner (Amer. J. Math. 43 (1921) 126), as quoted in Paston and Sheykin ([arXiv:1306.4826](https://arxiv.org/abs/1306.4826)); we could not open his article. Apart from this case we found no earlier proof of Theorems 1 to 4. The search is described in Section 1.3 of the paper; it was limited.
+
+## Versions
+- **1.1** (24 December 2026): Kasner's theorem is credited. The theorems, the proofs and the programs are unchanged.
+- **1.0** (23 December 2026): first version.
 
 ## Programs
 Details are in `programs/README.txt`. Exact rational arithmetic, Python without other packages, about one second each. The proofs do not depend on the programs, apart from one sentence on the near-null form for a = 3M/5.
